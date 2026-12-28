@@ -1,7 +1,6 @@
 {
-  "build_id": "65e280428164af85",
+  "build_id": "c7a24fb4cd13b5a5",
   "files": {
-    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
     "README.md": "8642b72e329915ad2f75b67d1af455e40782361d1bbf06183306fb091b0c8bb8",
     "__init__.py": "3356a530e15a6ffd36e552f697369a45fee3df04f9c2be18a6de17fb41cc2669",
     "_conf_schema.json": "371a126357443caec9020cefbc309b26d0cdb2e9bab1c6894b247c20b6048283",
@@ -9,11 +8,11 @@
     "api.py": "a758fe314b6c5bf7ef975ba5060ef826d7e3dc888ad42247452577e425933ba2",
     "config_schema.json": "1f02d357bfaadb6b5182717686083f31bb214497c3e2ca73830a4757bc468053",
     "cover.png": "e85868606836fd3e9804323f67c82e38b6c6b47928509e968d33b5aa8e5b122f",
-    "defaults.py": "3008eee7fbe73541990400ea2597081d854e2f122a27a935b51002719fe099b3",
+    "defaults.py": "36d5d507f2eec052d7176c5c418b7354b91f7f74cb90caa61d75dec1524fcd6b",
     "group_scope.py": "aa7b41d3f775f47105f7645fc2b23bd3ae6c6d0fee0338419ee5f361810ddd63",
     "logo.png": "fced571e0e72510c8c8bbed0e63b729968c702271923dec52779626a2b9f0571",
     "main.py": "19e1d45f4a267cd37a7391d234d0c7b6e5a2850906711e3dfbfda1d9e4536402",
-    "metadata.yaml": "60c30c8e7d110585073a5c9871e076cd55955b2e794280948695a51a1ce5d83f",
+    "metadata.yaml": "67cf35e48f738af08ca0137c61411fde9d5911654d0a075f2a6fc6f4a5e19c52",
     "models.py": "3b00fa403efc6e0121a05822226aef418ade7871df70ead13dbbd4d29a1c0f82",
     "requirements.txt": "8865fb78ae10c03591988d945460cb17f7a432a2eb44314cfe6f38394d9b7398",
     "runtime.py": "54188fa857a5882c3780d08bf757b759a9c3ec75561b9937660ce8ee537b3db7",
@@ -53,5 +52,5 @@
     "4.30.3",
     "4.30.5"
   ],
-  "version": "2.5.2+local.20261226.1"
+  "version": "2.5.3"
 }
