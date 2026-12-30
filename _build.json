@@ -1,18 +1,18 @@
 {
-  "build_id": "067eb4f5cba7d675",
+  "build_id": "89e9bf922437e442",
   "files": {
-    "README.md": "aad5c57d75a2f72213b0e8e62bdfd179bd142dfa83b2234c98df376b8c056c05",
+    "README.md": "ed2f4681a68077211a27c557279f10d38531538d3732bb95bbe67adb6c50e4bc",
     "__init__.py": "3356a530e15a6ffd36e552f697369a45fee3df04f9c2be18a6de17fb41cc2669",
     "_conf_schema.json": "371a126357443caec9020cefbc309b26d0cdb2e9bab1c6894b247c20b6048283",
     "achievement_times.py": "3a1764040c0676bbd4f280649d4fa2f7c927eb4588ccbdd8782f9028dbc9e874",
     "api.py": "1cd6684ef28b9a8acc2a54d8fc342e84218129ca5eb8a81737acc32d56d81493",
     "config_schema.json": "1f02d357bfaadb6b5182717686083f31bb214497c3e2ca73830a4757bc468053",
     "cover.png": "e85868606836fd3e9804323f67c82e38b6c6b47928509e968d33b5aa8e5b122f",
-    "defaults.py": "148e8e913383d6aa62996e6dbf996795abd62ca83f8915aa1cfb207b0efd9eb4",
+    "defaults.py": "ef4c5b7a3ca30f64f39498130bbb0b89b968bed0d7b6e961ec9df894ff19f683",
     "group_scope.py": "aa7b41d3f775f47105f7645fc2b23bd3ae6c6d0fee0338419ee5f361810ddd63",
     "logo.png": "fced571e0e72510c8c8bbed0e63b729968c702271923dec52779626a2b9f0571",
     "main.py": "19e1d45f4a267cd37a7391d234d0c7b6e5a2850906711e3dfbfda1d9e4536402",
-    "metadata.yaml": "bed86ed3bb005ef74ba0f6febfecd28766d165a01ea3059126513a8d86ebfde4",
+    "metadata.yaml": "e7849f8d8b2b25f7172a117d49e3ce78e9cafd4785f3f0d9e1312a20bd3c47cb",
     "models.py": "3b00fa403efc6e0121a05822226aef418ade7871df70ead13dbbd4d29a1c0f82",
     "requirements.txt": "8865fb78ae10c03591988d945460cb17f7a432a2eb44314cfe6f38394d9b7398",
     "runtime.py": "54188fa857a5882c3780d08bf757b759a9c3ec75561b9937660ce8ee537b3db7",
@@ -50,7 +50,8 @@
   "image_host": "4.30.3",
   "module": "astrbot_plugin_steam_monitor",
   "tested_hosts": [
+    "4.30.3",
     "4.30.5"
   ],
-  "version": "2.6.3"
+  "version": "2.7.0"
 }
